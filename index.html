@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rooster Hub | Login</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="login-body">
+
+  <div class="login-box">
+    <div class="logo">🐓</div>
+
+    <h1>Rooster Hub</h1>
+    <p class="subtitle">Premium Rooster Management Portal</p>
+
+    <form id="loginForm" autocomplete="off">
+
+      <!-- Username -->
+      <div class="input-group">
+        <input type="text" id="username" required>
+        <label>Username</label>
+      </div>
+
+      <!-- Password -->
+      <div class="input-group password-box">
+        <input type="password" id="password" required>
+        <label>Password</label>
+        <span class="toggle-pass" onclick="togglePassword()" title="Show / Hide Password">👁</span>
+      </div>
+
+      <!-- Forgot -->
+      <div class="login-extra">
+        <a href="javascript:void(0)">Forgot password?</a>
+      </div>
+
+      <!-- Button -->
+      <button type="submit" id="loginBtn">
+        <span id="btnText">Sign In</span>
+        <span id="spinner" class="spinner"></span>
+      </button>
+
+    </form>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

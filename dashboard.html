@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rooster Hub | Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<header class="navbar">
+
+  <div class="nav-left">
+    <span class="hamburger" onclick="toggleMenu()">☰</span>
+    <span class="logo-text">🐓 Rooster Hub</span>
+  </div>
+
+  <!-- NAV LINKS -->
+  <ul class="nav-links" id="navMenu">
+    <li>Home</li>
+
+    <li class="dropdown" onclick="toggleCategory(event)">
+      Categories ▾
+      <ul class="dropdown-menu" id="catMenu">
+        <li onclick="filterBreed('Aseel')">Aseel</li>
+        <li onclick="filterBreed('Kadaknath')">Kadaknath</li>
+        <li onclick="filterBreed('Country')">Country</li>
+        <li onclick="filterBreed('Giriraja')">Giriraja</li>
+        <li onclick="filterBreed('Vanaraja')">Vanaraja</li>
+      </ul>
+    </li>
+  </ul>
+
+  <div class="nav-actions">
+    <span class="profile-icon" onclick="toggleProfile()">👤</span>
+    <button class="theme-btn" onclick="toggleTheme()">🌙</button>
+    <button class="logout" onclick="logout()">Logout</button>
+  </div>
+
+</header>
+
+<!-- ===== SEARCH ===== -->
+<section class="search-bar">
+  <input 
+    type="text" 
+    placeholder="Search roosters by breed or age..."
+    onkeyup="searchRooster(this.value)"
+  />
+</section>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <h1>Explore Premium Rooster Details</h1>
+  <p>Age, breed & approximate pricing – all in one place</p>
+</section>
+
+<!-- ===== ROOSTER GRID ===== -->
+<section class="cards" id="roosterCards"></section>
+  <div class="load-more">
+    <button onclick="loadMore()">Load More</button>
+  </div>
+</footer>
+
+
+
+<!-- ===== PROFILE PANEL ===== -->
+<div class="profile-panel" id="profilePanel">
+  <h3>Profile</h3>
+  <p><b>Name:</b> Admin User</p>
+  <p><b>Username:</b> admin</p>
+  <p><b>Email:</b> admin@roosterhub.com</p>
+  <p><b>Role:</b> Admin</p>
+</div>
+
+<!-- ===== MODAL ===== -->
+<div class="modal" id="viewModal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">✖</span>
+    <div id="modalData"></div>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <p class="footer-actions">
+    <a class="neon-btn" href="mailto:dileepnarava91@gmail.com">📧 Email</a>
+    <a class="neon-btn" href="tel:9121397583">📞 Call</a>
+    <a class="neon-btn" href="https://wa.me/919121397583" target="_blank">💬 WhatsApp</a>
+    <a class="neon-btn" href="#" target="_blank">📸 Instagram</a>
+  </p>
+
+  <p class="highlight">
+    Want to add your rooster details to our website? Do contact us.
+  </p>
+
+  <!-- LOAD MORE AT END -->
+
+<script src="js/script.js"></script>
+</body>
+</html>
